@@ -110,3 +110,6 @@ Gemini: 다른 AI 모델에 비해 아쉬운 정보량과 출처 제공을 보�
 Claude: 내용 구성이 뛰어나고 구조화가 뛰어난 모습을 보였다.
 
 # 중간고사 준비
+<img width="702" height="1038" alt="image" src="https://github.com/user-attachments/assets/ff182d2c-d092-4fcd-8c16-2bb3a1dd94bf" />
+<img width="678" height="1081" alt="image" src="https://github.com/user-attachments/assets/95ce13f4-949a-4702-84b6-b1fb6f8cfbce" />
+<img width="722" height="531" alt="image" src="https://github.com/user-attachments/assets/1e121948-d8b0-4834-a6bd-a09a427090f9" />
