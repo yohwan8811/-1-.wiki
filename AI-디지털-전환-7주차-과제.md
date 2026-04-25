@@ -1,5 +1,5 @@
 # 실습 1
-## 기본 대화
+기본 대화
 >  질문 1: Gemini의 특별한 점 3가지와 ChatGPT, Claude와 다른 점을 설명해줘.
 <img width="722" height="948" alt="image" src="https://github.com/user-attachments/assets/1eb7fc69-37a0-49d2-afa6-8f85828c3b58" />
 
