@@ -49,6 +49,50 @@ A cute anthropomorphic frog character, designed in a classic American cartoon st
 
 ### 풍경 이미지
 
+프롬프트: A cute, stylized frog character in a classic American cartoon style, wearing a red t-shirt and blue denim shorts, is relaxing at a mountain campsite. The frog is sitting comfortably on a log next to a crackling campfire, with a simple green tent and hiking gear nearby. The entire background is filled with a majestic, sprawling mountain range under a vast sky, with numerous rugged peaks stretching far into the distance and dense pine forests covering the slopes. The scene is captured as a wide-angle landscape photograph, but with vibrant cartoon visuals, emphasizing the overwhelming scale and beauty of the mountains. Warm sunset light. Detailed, hand-drawn art feel, rich colors, cinematic composition.
+
+<img width="1502" height="1047" alt="Firefly_gpt-image_A cute, stylized frog character in a classic American cartoon style, wearing a red t- 403221" src="https://github.com/user-attachments/assets/88cdc089-37e3-48bd-b324-bdd8160dbde9" />
+
+
+### 제품/로고 디자인
+
+프롬프트: 캠핑용품 브랜드 로고를 만들어줘 모닥불을 상징적으로 사용해줘
+
+
+<img width="1254" height="1254" alt="Firefly_gpt-image_캠핑용품 브랜드 로고를 만들어줘 모닥불을 상징적으로 사용해줘 403221" src="https://github.com/user-attachments/assets/13f12098-0d8d-4eed-8ccd-b43eb39d0d0d" />
+
+# 종합 프로젝트 아이디어
+
+### 1. 브랜드 소개 이미지 생성
+
+컨셉
+코지한 분위기의 캠핑용품 브랜드 구상
+
+스타일 
+포근하고 따뜻한 스타일
+
+로고 디자인
+
+포근하고 따뜻한 느낌을 중심으로모닥불을 상징으로 생성
+
+### 2. 영상구성 
+
+컨셉
+도시에서 벗어나 자연과 하나되는 파스텔 톤의 애니메이션
+
+### 3. BGM
+
+컨셉 
+모닥불 타는 소리와 어쿠스틱 기타의 조화
+
+음악적인 요소
+장르: lofi jazz
+
+### 아이디어 메모
+포근하고 따뜻한 느낌을 중심으로모닥불을 상징으로 한 가상의 캠핑용품 브랜드를 표현하고자 한다.
+
+만들고 싶은 스타일은 코지하고 따뜻한 파스텔톤 스타일이다. 자연과 조화롭게 함께하는 모습을 중심으로 자연스러운 일러스트 스타일로 제작하고자 한다
 
 
 
+<img width="1254" height="1254" alt="Firefly (19)" src="https://github.com/user-attachments/assets/6cc151a8-d512-4409-9016-5f7b5ba8cd00" />
